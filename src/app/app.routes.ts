@@ -1,3 +1,12 @@
 import { Routes } from '@angular/router';
 
-export const routes: Routes = [];
+import { Graphs } from './graphs/graphs';
+
+export const routes: Routes = [
+
+{
+  path:'graphs',
+  component:Graphs
+}
+
+];
